@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/guneshsingh/leetcode1/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/guneshsingh/leetcode1/tree/master/2965-find-missing-and-repeated-values) |
 | [3360-stone-removal-game](https://github.com/guneshsingh/leetcode1/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/guneshsingh/leetcode1/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/guneshsingh/leetcode1/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/guneshsingh/leetcode1/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/guneshsingh/leetcode1/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/guneshsingh/leetcode1/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/guneshsingh/leetcode1/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/guneshsingh/leetcode1/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/guneshsingh/leetcode1/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/guneshsingh/leetcode1/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
